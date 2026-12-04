@@ -1,5 +1,5 @@
 {
-  "name": "lockward",
+  "name": "@breaktroughf1/lockward",
   "version": "0.0.0",
   "description": "Lockfile and policy gate for AI agent skills, MCP servers, hooks and rules (installs the signed Lockward binary)",
   "keywords": [

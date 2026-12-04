@@ -85,7 +85,7 @@ jobs:
         env:
           VERSION: ${{ needs.build.outputs.version }}
         run: |
-          mkdir t && tar -xzf out/npm/lockward-*.tgz -C t
+          mkdir t && tar -xzf out/npm/breaktroughf1-lockward-*.tgz -C t
           out="$(node t/package/bin/lockward.js version)"
           echo "$out"; test "$out" = "lockward ${VERSION}"
       - name: PyPI package runs the verified binary
@@ -105,7 +105,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: npm
-      url: https://www.npmjs.com/package/lockward
+      url: https://www.npmjs.com/package/@breaktroughf1/lockward
     permissions:
       contents: read
       id-token: write   # npm trusted publishing (OIDC); provenance is automatic
@@ -123,10 +123,10 @@ jobs:
       - name: Publish (skipped when this version is already on npm)
         shell: bash
         run: |
-          tgz=$(ls out/npm/lockward-*.tgz)
-          version=${tgz##*/lockward-}; version=${version%.tgz}
-          if npm view "lockward@${version}" version >/dev/null 2>&1; then
-            echo "::notice::lockward@${version} is already on npm; nothing to publish"
+          tgz=$(ls out/npm/breaktroughf1-lockward-*.tgz)
+          version=${tgz##*/breaktroughf1-lockward-}; version=${version%.tgz}
+          if npm view "@breaktroughf1/lockward@${version}" version >/dev/null 2>&1; then
+            echo "::notice::@breaktroughf1/lockward@${version} is already on npm; nothing to publish"
             exit 0
           fi
           npm publish "$tgz" --access public
