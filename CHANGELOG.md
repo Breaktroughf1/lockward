@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Changed
+- The npm package moves to `@breaktroughf1/lockward` in the Breaktroughf1 npm organization (`npx @breaktroughf1/lockward`). The command it installs is still `lockward`. The unscoped `lockward` package on npm is deprecated and points here; PyPI, Homebrew, Go and the container image are unchanged.
+
 ## [0.2.3] - 2026-11-26
 
 ### Fixed
