@@ -7,6 +7,9 @@ All notable changes to this project are documented here. The format follows [Kee
 ### Changed
 - The npm package moves to `@breaktroughf1/lockward` in the Breaktroughf1 npm organization (`npx @breaktroughf1/lockward`). The command it installs is still `lockward`. The unscoped `lockward` package on npm is deprecated and points here; PyPI, Homebrew, Go and the container image are unchanged.
 
+### Security
+- Built with Go 1.27.5, which fixes standard-library vulnerabilities in net/http and encoding/json (including GO-2026-7038 and GO-2026-7049) that govulncheck reports as reachable from Go 1.27.4.
+
 ## [0.2.3] - 2026-11-26
 
 ### Fixed
